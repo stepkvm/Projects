@@ -5,3 +5,4 @@ projects - 3d/cloud/smarthome
 🧠 Voltage generator <br />
 🧠 Home Plasma High voltage generator<br />
 🧠 SmartHome dashbord E-INK<br />
+🧠 HealthHomeLab - Theranos like idea
